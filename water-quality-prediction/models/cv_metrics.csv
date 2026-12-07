@@ -1,0 +1,5 @@
+Model,accuracy,precision,recall,f1,roc_auc,f1_std
+Baseline (always majority),0.61,0.0,0.0,0.0,0.5,0.0
+Logistic Regression,0.495,0.378,0.462,0.416,0.477,0.028
+Decision Tree,0.626,0.562,0.314,0.378,0.592,0.11
+Random Forest,0.664,0.579,0.509,0.541,0.689,0.023
